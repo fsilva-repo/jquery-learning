@@ -1,0 +1,214 @@
+
+body {
+  font-family: fantasy, Arial, sans-serif, Helvetica, monospace;
+  text-align: center;
+  background-color: rgb(206, 206, 206);
+  margin: 0;
+  padding: 0;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  color: rgb(143, 23, 255);
+  margin-top: 20px;
+}
+.block-p {
+  font-size: 1rem;
+  color: rgb(194, 13, 82);
+  margin-top: 0px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.aditive-block {
+  font-size: 1rem;
+  color: rgb(41, 116, 255);
+  margin-top: 20px;
+  width: 170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+ .aditive-block li {
+  text-decoration: underline;
+  list-style: symbols('★');
+ }
+.additive-title {
+  font-size: 1.5rem;
+  color: rgb(41, 116, 255);
+  margin-top: 20px;
+}
+.description-aditive {
+  font-size: 1rem;
+  color: rgb(194, 64, 13);
+  margin-top: 0px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.secondary-title {
+  font-size: 2.5rem;
+  color: rgb(41, 155, 26);
+  margin-top: 20px;
+}
+/* show primary colors div block */
+.primary-color {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 10px;
+}
+.primary-color div {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.primary-color .red {
+  background-color: rgb(247, 26, 26);
+}
+.primary-color .green {
+  background-color: rgb(23, 150, 33);
+}
+.primary-color .blue {
+  background-color: rgb(17, 85, 211);
+}
+
+
+
+/** show primary subtractive colors div block */
+.primary-subtractive-color {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.primary-subtractive-color div {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.primary-subtractive-color .cyan {
+  background-color: rgb(8, 202, 202);
+}
+.primary-subtractive-color .magenta {
+  background-color: rgb(247, 26, 247);
+}
+.primary-subtractive-color .yellow {
+  background-color: rgb(247, 247, 26);
+}
+.subtractive-title {
+  font-size: 1.5rem;
+  color: rgb(41, 116, 255);
+  margin-top: 20px;
+}
+.description-subtractive {
+  font-size: 1rem;
+  color: rgb(194, 64, 13);
+  margin-top: 0px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.subtractive-colors {
+  font-size: 1rem;
+  color: rgb(247, 26, 247);
+  text-decoration: underline;
+  list-style: symbols('★');
+  margin-top: 20px;
+  width: 170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+
+
+/* show secondary colors div block one */
+.div-one {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+#one-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: rgb(17, 85, 211);
+}
+#two-block {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(0, 150, 25);
+  margin-top: 10px;
+}
+
+
+/* show secondary colors div block two */
+.div-two {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-top: 20px;
+}
+#three-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  background-color: rgb(247, 26, 26);
+}
+#four-block {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(17, 85, 211);
+}
+
+/* show secondary colors div block three */
+.div-three {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-top: 20px;
+}
+#five-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  background-color: rgb(247, 26, 26);
+}
+#six-block {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(0, 150, 25);
+}
+
+.description-secondary-aditive {
+  font-size: 1rem;
+  color: rgb(139, 0, 194);
+  margin-top: 20px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.description-secondary-subtractive {
+  font-size: 1rem;
+  color: rgb(0, 133, 22);
+  margin-top: 20px;
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}

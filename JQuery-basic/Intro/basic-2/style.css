@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10%;
+  padding: 0;
+  background-color: #bebebe;
+  color: #1a1a1a;
+}
+
+#msg-jquery {
+ display: none;
+}
+#msg-vanilla {
+  display: none;
+}
+
+.hideElementJS {
+  margin-top: 5%;
+}
+
+
+#hideButtonJS {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #1e92ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+#hideButtonJquery  {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #1e92ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+#hideButtonJquery:hover, #hideButtonJS:hover {
+  background-color: #0d6efd;
+}
+#hideButtonJquery:active, #hideButtonJS:active {
+  background-color: #0a58ca;
+}
+
+.hideElementJquery ul {
+  list-style-type: circle;
+  padding-left: 20px;
+}
+
+.hideElementJS ul {
+  list-style-type: circle;
+  padding-left: 20px;
+}

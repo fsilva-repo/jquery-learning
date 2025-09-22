@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10%;
+  background-color: #bcbec0;
+  color: #333;
+}
+
+input:focus, textarea:focus, select:focus{
+  outline: 0.1px solid #2791e7;
+}
+
+#entry-mail {
+  font-size: 1.2em;
+  padding: 3px;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  background-color: #e9ecf0;
+}
+
+#entry-password {
+  font-size: 1.2em;
+  padding: 3px;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  background-color: #e9ecf0;
+}
+
+#entry-checkbox {
+  width: 15px;
+  height: 15px;
+  vertical-align: middle;
+  margin-right: 5px;
+  border: none;
+  background-color: #e9ecf0;
+}
+
+.btn {
+  font-size: 1em;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  background-color: #2791e7;
+  color: white;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #1a86df;
+  box-shadow: 0 0px 6px rgb(83, 183, 250);
+}
+.btn:active {
+  background-color: #0d6efd;
+}
+
+
