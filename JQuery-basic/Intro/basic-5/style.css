@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Fira+Code:wght@300..700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+.google-sans-code {
+  font-family: "Google Sans Code", monospace;
+  font-weight: 500;
+}
+
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: rgb(141, 141, 141);
+}
+
+.box-list {
+  width: 300px;
+  padding: 20px;
+  margin: 5% auto;
+  list-style: circle;
+  border-radius: 10px;
+  background-color: rgba(211, 211, 211, 1);
+  box-shadow: 0px 0px 10px rgb(73, 73, 73);
+}
+
+.box-btn {
+  width: 300px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: white;
+  margin: 20px auto;
+  text-align: center;
+  border-radius: 5px;
+  background-color: rgb(92, 92, 92);
+}
+
+button {
+  padding: 3px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(219, 219, 219);
+  color: rgb(27, 27, 27);
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(196, 195, 195);
+}
+button:active {
+  background-color: rgb(92, 92, 92);
+  color: white;
+}
+
+.blackWhite {
+  width: 100px;
+  padding: 3px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  color: white;
+  margin: 0px auto;
+  text-align: center;
+  border-radius: 5px;
+  background-color: rgb(92, 92, 92);
+}
+#blackWhite {
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(219, 219, 219);
+  color: rgb(27, 27, 27);
+  font-size: 1rem;
+  cursor: pointer;
+}
+#blackWhite:hover {
+  background-color: rgb(196, 195, 195);
+}
+#blackWhite:active {
+  background-color: rgb(92, 92, 92);
+  color: white;
+}
+
+.black {
+  background-color: rgb(56, 56, 56);
+}
+
+
+@media (max-width: 400px) {
+  .box-list {
+    width: 98vw;
+    border-radius: 0px;
+  }
+
+  .box-btn {
+    width: 95vw;
+    border-radius: 0px;
+  }
+}
